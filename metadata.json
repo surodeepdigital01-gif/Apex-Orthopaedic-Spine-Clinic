@@ -1,0 +1,6 @@
+{
+  "name": "Apex Orthopaedic & Spine Clinic — Authority Clinic Demo",
+  "description": "Mobile-first authority website demo for Apex Orthopaedic & Spine Clinic in Kolkata, showcasing Pillar 01 by Clinic Growth Helpers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
