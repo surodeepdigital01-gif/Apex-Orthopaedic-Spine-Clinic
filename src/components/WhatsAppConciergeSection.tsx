@@ -353,7 +353,7 @@ export function WhatsAppConciergeSection({
   return (
     <section
       id="pillar-02-whatsapp"
-      className="no-print relative overflow-hidden scroll-mt-24 py-10 lg:py-5 bg-[#0B192C] text-[#FAF9F6] border-b border-white/10"
+      className="no-print relative overflow-hidden scroll-mt-32 pt-20 pb-20 bg-[#0B192C] text-[#FAF9F6] border-b border-white/10"
     >
       {/* Subtle Ambient Background Glow */}
       <div
@@ -420,9 +420,9 @@ export function WhatsAppConciergeSection({
         </motion.div>
 
         {/* Split-Screen Interactive Demo */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch lg:h-[528px] xl:h-[560px]">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           {/* LEFT (5 cols): Realistic WhatsApp Business Phone Frame */}
-          <div className="lg:col-span-5 h-[520px] lg:h-full min-h-0 flex flex-col">
+          <div className="lg:col-span-5 h-[540px] lg:h-auto lg:min-h-[560px] min-h-0 flex flex-col">
             <div className="flex-1 min-h-0 p-[6px] rounded-[2rem] bg-gradient-to-b from-slate-600/40 via-[#15283E] to-[#0D1E31] shadow-[0_24px_60px_-18px_rgba(0,0,0,0.65)] ring-1 ring-white/15 flex flex-col">
               <div className="flex-1 min-h-0 flex flex-col rounded-[1.6rem] overflow-hidden bg-[#EFEAE2]">
                 {/* WhatsApp Business Header */}
@@ -648,9 +648,9 @@ export function WhatsAppConciergeSection({
           </div>
 
           {/* RIGHT (7 cols): Live Reception Triage & CRM Panel */}
-          <div className="lg:col-span-7 lg:h-full min-h-0 flex flex-col gap-3.5 xl:gap-4">
+          <div className="lg:col-span-7 flex flex-col gap-5 h-auto min-w-0">
             {/* Card A — Live Patient Triage Status */}
-            <div className="flex-1 min-h-0 rounded-2xl bg-[#10233A]/90 border border-white/10 p-4 sm:p-5 flex flex-col justify-between shadow-lg">
+            <div className="relative h-auto w-full rounded-2xl bg-[#10233A]/90 border border-white/10 p-6 shadow-lg">
               <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-white/10">
                 <div className="flex items-center gap-2.5">
                   <div className="w-7 h-7 rounded-lg bg-[#14B8A6]/15 border border-[#14B8A6]/25 flex items-center justify-center shrink-0">
@@ -680,7 +680,7 @@ export function WhatsAppConciergeSection({
                 </span>
               </div>
 
-              <dl className="flex-1 grid grid-cols-2 lg:grid-cols-3 gap-2.5 pt-3.5 content-stretch text-sm">
+              <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-4 text-sm">
                 <div className="p-3 rounded-xl bg-white/[0.035] border border-white/[0.08] flex flex-col justify-center">
                   <dt className="text-[10px] font-mono uppercase tracking-wider text-slate-400 mb-1">
                     Response Speed
@@ -746,7 +746,7 @@ export function WhatsAppConciergeSection({
             </div>
 
             {/* Card B — Automated Follow-Up Timeline (No-Show Reducer) */}
-            <div className="shrink-0 rounded-2xl bg-[#10233A]/90 border border-white/10 p-4 sm:p-5 shadow-lg">
+            <div className="relative h-auto w-full rounded-2xl bg-[#10233A]/90 border border-white/10 p-6 shadow-lg">
               <div className="flex items-center justify-between gap-2 mb-3.5">
                 <div className="flex items-center gap-2.5">
                   <div className="w-7 h-7 rounded-lg bg-[#14B8A6]/15 border border-[#14B8A6]/25 flex items-center justify-center shrink-0">
@@ -783,8 +783,8 @@ export function WhatsAppConciergeSection({
               </div>
             </div>
 
-            {/* Card C — Action Footer (aligned flush with bottom of phone frame) */}
-            <div className="shrink-0 rounded-2xl bg-gradient-to-br from-[#0F766E]/25 via-[#0E3140]/80 to-[#0D2136] border border-[#14B8A6]/30 p-4 sm:p-5 shadow-lg">
+            {/* Card C — Action Footer */}
+            <div className="relative h-auto w-full rounded-2xl bg-gradient-to-br from-[#0F766E]/25 via-[#0E3140]/80 to-[#0D2136] border border-[#14B8A6]/30 p-6 shadow-lg">
               <div className="flex items-start justify-between gap-3 mb-3.5">
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">

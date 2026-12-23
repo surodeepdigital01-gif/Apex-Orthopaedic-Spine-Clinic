@@ -7,16 +7,37 @@ interface FloatingWhatsAppLauncherProps {
 }
 
 export function FloatingWhatsAppLauncher({ onClick }: FloatingWhatsAppLauncherProps) {
-  const [visible, setVisible] = useState(false);
+  const [scrolledPastHero, setScrolledPastHero] = useState(false);
+  const [inWhatsAppSection, setInWhatsAppSection] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
-      setVisible(window.scrollY > 500);
+      setScrolledPastHero(window.scrollY > 500);
     };
     handleScroll();
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  useEffect(() => {
+    const target = document.getElementById('pillar-02-whatsapp');
+    if (!target || typeof IntersectionObserver === 'undefined') return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (entry) {
+          setInWhatsAppSection(entry.isIntersecting);
+        }
+      },
+      { threshold: 0.12 }
+    );
+
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, []);
+
+  const visible = scrolledPastHero && !inWhatsAppSection;
 
   return (
     <AnimatePresence>
@@ -30,7 +51,7 @@ export function FloatingWhatsAppLauncher({ onClick }: FloatingWhatsAppLauncherPr
           onClick={onClick}
           aria-label="Jump to Pillar 02 WhatsApp Concierge Demo"
           title="Open 24/7 WhatsApp Concierge Demo"
-          className="no-print fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-[#0F766E] hover:bg-[#0B5D56] text-white shadow-lg shadow-[#0B192C]/25 border border-white/20 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#0F766E]"
+          className="no-print fixed bottom-4 right-4 z-40 w-11 h-11 rounded-full bg-[#0F766E] hover:bg-[#0B5D56] text-white shadow-lg shadow-[#0B192C]/25 border border-white/20 flex items-center justify-center transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#0F766E]"
         >
           <MessageCircle className="w-5 h-5" aria-hidden="true" />
         </motion.button>
